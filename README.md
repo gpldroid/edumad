@@ -25,6 +25,7 @@
 - project/APPROVED_TABLE_OF_CONTENTS.md: الفهرس المستعاد.
 - project/ARCHIVE_INVENTORY.md: جرد المواد المتاحة.
 - project/EDITORIAL_NOTES.md: قواعد التحرير والتوثيق.
+- project/EDITORIAL_LANGUAGE_AUDIT_2026-11-30.md: نتائج التدقيق اللغوي والأسلوبي والتحقق من مراجع 2025–2026.
 - project/PROGRESS.md: سجل التقدم والحالة الحالية.
 - CHANGELOG.md: سجل جميع التغييرات والإصدارات.
 - project/RELEASE_POLICY.md: سياسة الترقيم والإصدارات والاعتماد.
