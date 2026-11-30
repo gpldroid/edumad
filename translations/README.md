@@ -23,5 +23,5 @@ Each edition must contain the introduction, all 22 chapters, and the conclusion.
 
 Machine-assisted translation may be used as a first draft only. It is not an approved final translation.
 
-## Edition status
-See `translations/TRANSLATION_STATUS.md`. No target-language edition is publishable until its complete text and review are finished.
+## Edition status and indexing
+See `translations/TRANSLATION_STATUS.md` for the page-by-page inventory and `translations/INDEXING_POLICY.md` for the publication rules. The language folders currently contain preparation files only; no target-language content page is translated or indexable. Do not treat a green CI result as translation approval.
