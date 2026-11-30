@@ -127,6 +127,5 @@
 - Cialdini, Robert B. *Influence: The Psychology of Persuasion*. Revised edition. Harper Business, 2006.
 - Sunstein, Cass R. *The Ethics of Influence: Government in the Age of Behavioral Science*. Cambridge University Press, 2016.
 - Thaler, Richard H., and Cass R. Sunstein. *Nudge: Improving Decisions about Health, Wealth, and Happiness*. Yale University Press, 2008.
-- UNESCO. *Media and Information Literate Citizens: Think Critically, Click Wisely!* 2021. https://www.unesco.org/en/media-information-literacy
 - OECD. (2022). *Dark commercial patterns* (OECD Digital Economy Papers). https://doi.org/10.1787/44f5e846-en
 
